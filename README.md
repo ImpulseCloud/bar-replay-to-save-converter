@@ -4,8 +4,8 @@ Stop any [Beyond All Reason](https://www.beyondallreason.info/) replay at any mo
 
 ## Download
 
-- **[Download for Windows](../../releases/latest/download/replay-to-skirmish-windows.zip)**: nothing else to install. It uses Python 3.9 or newer if you have it (preferred), and PowerShell if you don't.
-- [Download for Linux (untested)](../../releases/latest/download/replay-to-skirmish-linux-untested.zip): command line, needs Python 3.9 or newer.
+- **[Download for Windows](../../releases/latest/download/bar-replay-to-save-converter-windows.zip)**: nothing else to install. It uses Python 3.9 or newer if you have it (preferred), and PowerShell if you don't.
+- [Download for Linux (untested)](../../releases/latest/download/bar-replay-to-save-converter-linux-untested.zip): command line, needs Python 3.9 or newer.
 
 ## Start (Windows)
 
